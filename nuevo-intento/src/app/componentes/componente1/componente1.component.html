@@ -1,0 +1,17 @@
+<h3 class="titulo">Este es un primer componente #1</h3>
+<section>
+    @if(islogin){
+        <h3>Bievenido, {{usuario}}</h3>
+        <img (click)="greet()" src="https://github.com/midudev.png" alt="photo">
+    }@else {
+        <h4>Inicia sesion </h4>
+        <button (click)="islogin =true">Login para ver la foto</button>
+    }
+    <!-- <app-games 
+    (addFavoriteEvent)="getFavorite($event)"
+    username="{{ usuario }}"> 
+    </app-games>
+    @if (favGame !== ''){
+        <p>Tu juego favorito es {{ favGame }}</p>
+    } -->
+</section>

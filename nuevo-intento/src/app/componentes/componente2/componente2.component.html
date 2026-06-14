@@ -1,0 +1,11 @@
+<div class="componente2">
+    <h3 class="titulo">Este es un segundo componente #2</h3>
+    <app-games
+    (addFavoriteEvent)="getFavorite($event)"
+    username="{{ usuario }}">
+    </app-games>
+    @if (favGame !== ''){
+        <p>Tu juego favorito es {{ favGame }}</p>
+    }
+</div>
+

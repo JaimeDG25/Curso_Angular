@@ -1,0 +1,24 @@
+div{
+    background-color: rgb(20, 0, 91);
+    color: aqua;
+    padding: 15px;
+    border-radius:15px ;
+}
+h3{
+    color: rgb(233, 23, 69);
+}
+section{
+    border-radius: 20px;
+    background-color: rgb(32, 32, 32);
+    color: greenyellow;
+    padding: 10px;
+}
+section p{
+    color: #fff;
+}
+.color1{
+    color: rgb(200, 255, 0);
+}
+.color2{
+    color: rgb(255, 0, 0);
+}

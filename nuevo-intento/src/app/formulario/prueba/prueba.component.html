@@ -1,0 +1,37 @@
+<div class="formulario">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()">
+        <label for="usuario">Usuario:</label>
+        <input id="usuario" formControlName="usuario" />
+        <div *ngIf="form.get('usuario')?.invalid && form.get('usuario')?.touched">
+            <small *ngIf="form.get('nombre')?.errors?.['required']">Este campo es obligatorio.</small>
+        </div>
+
+        <label for="contrasena">Contraseña:</label>
+        <input type="password" id="contrasena" formControlName="contrasena" />
+        <div *ngIf="form.get('contrasena')?.invalid && form.get('contrasena')?.touched">
+            <small *ngIf="form.get('contrasena')?.errors?.['required']">La contraseña es obligatoria.</small>
+            <small *ngIf="form.get('contrasena')?.errors?.['minlength']">La contraseña debe ser de al menos 10 carácteres.</small>
+        </div>
+
+        <label for="correo">Correo Electrónico:</label>
+        <input id="correo" formControlName="correo" />
+        <div *ngIf="form.get('correo')?.invalid && form.get('correo')?.touched">
+            <small *ngIf="form.get('correo')?.errors?.['required']">El correo es obligatorio.</small>
+            <small *ngIf="form.get('correo')?.errors?.['email']">El correo no es válido.</small>
+        </div>
+
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" formControlName="nombre" />
+        <div *ngIf="form.get('nombre')?.invalid && form.get('nombre')?.touched">
+            <small *ngIf="form.get('nombre')?.errors?.['required']">Este campo es obligatorio.</small>
+        </div>
+
+        <label for="apellido">Apellido:</label>
+        <input id="apellido" formControlName="apellido" />
+        <div *ngIf="form.get('apellido')?.invalid && form.get('apellido')?.touched">
+            <small *ngIf="form.get('apellido')?.errors?.['required']">Este campo es obligatorio.</small>
+        </div>
+    
+        <button type="submit" [disabled]="form.invalid">Enviar</button>
+    </form>
+</div>

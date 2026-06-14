@@ -1,0 +1,57 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-12 principal">
+      <h1 class="titulo">ESTA ES MI PRIMERA PAGINA PRINCIPAL DE app.componenet.html</h1>
+    </div>
+  </div><br><br><br><br>
+  <hr style="border: 3px solid #000000; width: 95%; margin: 20px auto;">
+  <div class="row">
+    <div class="col-md-3 elecciones">
+      <h3>Esta es una seccion para las elecciones </h3><hr>
+      <nav>
+        <ul>
+          <li><a href="#seccion1">Ir a Sección de componenete 1</a></li>
+          <li><a href="#seccion2">Ir a Sección de los pipes</a></li>
+          <li><a href="#seccion3">Ir a Sección formulario</a></li>
+          <li><a href="#seccion4">Ir a Sección las navegaciones</a></li>
+          <li>Componentes</li>
+        </ul>
+      </nav>
+    </div>
+    <div class="col-md-8" id="seccion1">
+      <br>
+      <h2 >ESTA SECCION ES PARA LOS COMPONENETES QUE VAMOS A IMPEMENTAR</h2>
+      <hr>
+      <app-componente1></app-componente1><br>
+      <app-componente2></app-componente2><br id="seccion2">
+      <br><br>
+      <h2>ESTA SECCION ES PARA LA PARTE DE LOS PIPES</h2>
+      <hr>
+      <app-pipe1></app-pipe1>
+      <hr>
+      
+      <br id="seccion3"><br>
+      <h2>ESTA SECCION ES PARA LA PARTE DE UN FORMULARIO </h2>
+      <br id="seccion4"><br>
+      <h2>ESTA SECCION ES PARA LA PARTE DE LAS NAVEGACIONES </h2>
+      <hr>
+      <div class="row">
+        <nav>
+          <ul>
+            <li>
+              |
+              <a class="hola" routerLink="/default">PRINCIPAL</a>
+              |
+              <a class="hola" routerLink="/navegacion1">PAGINA 1 DE ANGULAR</a>
+              |
+              <a class="hola" routerLink="/navegacion2">PAGINA 2 DE ANGULAR</a>
+              |
+            </li>
+          </ul>
+        </nav>
+        <router-outlet></router-outlet>
+      </div>
+      <br>
+    </div>
+  </div>
+</div>

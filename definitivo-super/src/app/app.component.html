@@ -1,0 +1,39 @@
+<h1>Esta es la pagina principal de app.component.html</h1>
+<app-prueba1></app-prueba1>
+<app-prueba2></app-prueba2>
+
+<p>{{ 'Hola Angular' | uppercase }}</p> <!-- Convierte el texto a mayúsculas -->
+<p>{{ 1234.5678 | number:'1.2-2' }}</p> <!-- Formatea el número con dos decimales -->
+<p>{{ dateToday | date }}</p> <!-- Formatea una fecha -->
+
+<nav>
+  <form #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
+    <label for="name">Nombre:</label>
+    <input type="text" id="name" name="name" ngModel>
+  
+    <label for="email">Correo:</label>
+    <input type="email" id="email" name="email" ngModel>
+  
+    <button type="submit">Enviar</button>
+  </form>
+  
+  <p *ngIf="submitted">¡Formulario enviado! Nombre: {{ user.name }}, Email: {{ user.email }}</p>
+</nav>
+
+<nav>
+  <h2>Ejemplos del routing</h2>
+  <ul>
+    <li>
+      |
+      <a routerLink="/default">HOME</a>
+      |
+      <a routerLink="/pagina1">PAGINA 1 DE ANGULAR</a>
+      |
+      <a routerLink="/pagina2">PAGINA 2 DE ANGULAR</a>
+      |
+      
+    </li>
+    
+  </ul>
+</nav>
+<router-outlet></router-outlet>

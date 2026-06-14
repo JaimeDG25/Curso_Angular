@@ -1,0 +1,21 @@
+<div>
+    <h3>Pipes incorporados por Angular:</h3>
+
+    <p><strong class="color1">ANTES:</strong> "angular pipes" <strong class="color2">| AHORA:</strong> {{ 'angular pipes' | uppercase }}</p>
+    <p><strong class="color1">ANTES:</strong> "ANGULAR PIPES" <strong class="color2">| AHORA:</strong> {{ 'ANGULAR PIPES' | lowercase }}</p>
+    <p><strong class="color1">ANTES:</strong> 0.25 <strong class="color2">| AHORA:</strong> {{ 0.25 | percent }}</p>
+
+    <h3>Pipes por parámetros:</h3>
+
+    <p><strong class="color1">ANTES:</strong> {{ fechaActual }} <strong class="color2">| AHORA:</strong> {{ fechaActual | date:'dd/MM/yyyy' }}</p>
+    <p><strong class="color1">ANTES:</strong> {{ fecha }} <strong class="color2">| AHORA:</strong> {{ fecha | date:'fullDate' }}</p>
+    <p><strong class="color1">ANTES:</strong> 1234.56 <strong class="color2">| AHORA:</strong> {{ 1234.56 | number:'1.2-2' }}</p>
+    <p><strong class="color1">ANTES:</strong> 2500 <strong class="color2">| AHORA:</strong> {{ 2500 | currency:'USD' }}</p>
+
+    <h3>Creación de un pipe personalizado:</h3>
+    <section>
+        <p ><strong class="color1">ANTES:</strong> {{ valor }} </p><hr>
+        <p ><strong class="color2">AHORA:</strong> {{ valor | miPipePersonalizado }}</p>    
+    </section>
+    
+</div>

@@ -1,0 +1,21 @@
+.titulo{
+    background-color: rgb(38, 39, 39);
+    border: 1px solid rgb(35, 36, 36);
+    box-shadow: 0 0 5px rgb(148, 150, 150),
+        0 0 5px rgb(200, 202, 201), 0 0 5px rgb(204, 207, 206),
+        0 0 5px rgb(222, 238, 233), 0 0 5px rgb(198, 201, 200);
+    color: rgb(232, 232, 236);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.titulo:hover{
+    background-color: rgb(114, 111, 111);
+}
+.componente2{
+    background-color: rgb(36, 36, 36) !important;
+    border-radius: 10px;
+    padding: 5px;
+    color: rgb(255, 255, 255);
+}

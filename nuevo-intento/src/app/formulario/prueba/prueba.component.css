@@ -1,0 +1,60 @@
+  /* Estilo para el contenedor del formulario */
+  .formulario {
+    display: flex;  
+    justify-content: center;
+  }
+
+  form {
+    background-color: #6a0dad; /* Púrpura */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  /* Estilo para los inputs */
+  input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Estilo para el botón */
+  button {
+    padding: 10px;
+    background-color: #ffffff;
+    color: #6a0dad;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:disabled {
+    background-color: #d3d3d3;
+    color: #6a0dad;
+    cursor: not-allowed;
+  }
+  
+  button:hover:not(:disabled) {
+    background-color: #e0e0e0;
+  }
+  
+  /* Estilo para los textos de error */
+  small {
+    color: #ffcccc;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+  }
+  

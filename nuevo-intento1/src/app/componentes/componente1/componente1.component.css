@@ -1,0 +1,45 @@
+.titulo{
+    background-color: rgb(38, 39, 39);
+    border: 1px solid rgb(35, 36, 36);
+    box-shadow: 0 0 5px rgb(148, 150, 150),
+        0 0 5px rgb(200, 202, 201), 0 0 5px rgb(204, 207, 206),
+        0 0 5px rgb(222, 238, 233), 0 0 5px rgb(198, 201, 200);
+    color: rgb(232, 232, 236);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+.titulo:hover{
+    background-color: rgb(141, 137, 137);
+}
+img{
+    height: 200px;
+    width: 200px;
+}
+img:hover{
+    border: 5px solid rgb(2, 1, 88);
+    cursor: pointer;
+}
+button{
+    margin-left: 10px;
+    background-color: rgb(218, 3, 125);
+    border: 1px solid rgb(255, 25, 0);
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 0 5px rgb(255, 0, 68),
+        0 0 25px rgb(226, 1, 53);
+    font-size: 15px;
+    transition: all 0.5s;
+    color: rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+}
+button:hover{
+    transform: scale(1.1);
+    background-color: rgb(247, 107, 31);
+    border: 1px solid rgb(250, 173, 39);
+    box-shadow: 0 0 5px rgb(253, 38, 88),
+        0 0 10px rgb(255, 165, 47), 0 0 15px rgb(255, 165, 47),
+        0 0 55px rgb(255, 161, 47), 0 0 125px rgb(255, 154, 47);
+    color: rgb(232, 232, 236);
+}

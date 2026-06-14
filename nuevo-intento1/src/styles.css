@@ -1,0 +1,23 @@
+/* You can add global styles to this file, and also import other style files */
+body{
+    background-color: rgb(27, 27, 27);
+    color: white;
+}
+footer{
+    background-color: rgb(20, 20, 20);
+    text-align: center;
+}
+.footer{
+    text-align: center;
+    background-color: rgb(4, 4, 4);
+    padding: 15px;
+}
+ul{
+    list-style: none;
+}
+li{
+    text-decoration: none;
+}
+nav{
+    padding: 10px;
+}
